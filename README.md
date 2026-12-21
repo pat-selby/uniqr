@@ -2,7 +2,16 @@
 
 Read any QR code on your screen with one keypress. No phone needed.
 
-![UniQR picking between several codes](demo_colors.gif)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=AvkjMRh1Xko">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/pat-selby/uniqr/main/docs/media/uniqr-launch-still.png">
+      <img src="https://raw.githubusercontent.com/pat-selby/uniqr/main/docs/media/uniqr-launch.gif" width="640" alt="Watch the UniQR launch video. On Windows, press Win + Shift + Q, choose an on-screen QR code, and open its link in the browser.">
+    </picture>
+  </a>
+</p>
+
+[Watch the 28-second launch video](https://www.youtube.com/watch?v=AvkjMRh1Xko)
 
 [![CI](https://github.com/pat-selby/uniqr/actions/workflows/ci.yml/badge.svg)](https://github.com/pat-selby/uniqr/actions/workflows/ci.yml)
 
