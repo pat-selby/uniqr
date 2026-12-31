@@ -222,7 +222,9 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 .policy { margin-top: 20px; color: var(--muted); font-size: 16px; }
 .get .pair { display: flex; flex-wrap: wrap; gap: 8px; }
 footer { padding-block: 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.creator-credit { display: flex; align-items: center; gap: 10px; }
+.creator-credit img { flex: none; border-radius: 50%; }
 
 @media (max-width: 860px) {
   .hero .wrap, .try, .private { grid-template-columns: 1fr; }
@@ -472,7 +474,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <footer>
   <div class="wrap">
-    <span>Built by Patrick Selby. UniQR is MIT licensed.</span>
+    <span class="creator-credit"><img src="patrick-selby-profile.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><span>Built by Patrick Selby. UniQR is MIT licensed.</span></span>
     <span class="links"><a href="https://github.com/pat-selby/uniqr/blob/main/CODE_SIGNING_POLICY.md">Code signing policy</a> · <a href="https://github.com/pat-selby/uniqr/discussions">Questions or ideas?</a> · <a href="https://github.com/pat-selby/uniqr">github.com/pat-selby/uniqr</a></span>
   </div>
 </footer>
